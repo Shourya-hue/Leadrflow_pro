@@ -1,0 +1,6 @@
+{
+  "name": "Lead Capture & Admin Dashboard",
+  "description": "High-converting public landing page lead capture system with a real SQLite database and comprehensive admin lead management interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
